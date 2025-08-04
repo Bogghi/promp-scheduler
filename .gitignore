@@ -1,0 +1,17 @@
+# Jetbrains IDEs
+.idea/
+
+# macOS
+.DS_Store
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Node / Vue
+/src/vue/node_modules
+/src/vue/dist
+.env.local
+.env.*.local
